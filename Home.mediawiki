@@ -1,0 +1,27 @@
+Software Defect Prediction
+
+
+Software Defect Prediction (SDP) is the line of research that concerned with building prediction models, which leverage software metrics to predict defect-prone areas of a software.
+Motivation
+
+  Ground Reality
+The more complex (software like ours), the more defect prone
+Some code works well
+Some code creates issues again and again => HOT SPOT
+Hot spot 
+Inadequate (unit) test coverage
+Resistant to (unit) testing ?
+We are smart 
+Diligent, experienced, and fearless code reviewers, who are able to spot any issues and resolve them
+Still Bugs…
+Challenges
+Tracking changes in a hot spot versus generally harmless code.
+Huge code base, as well as team size
+
+Bug prediction
+
+Identify hot spots, and warn developers.
+Uses machine-learning and statistical analysis
+Simple algorithm, simply ranking files by the number of times they've been changed with a bug-fixing commit
+Adapt to changes, weighting each bug-fixing commit by its age i.e. 
+
